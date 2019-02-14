@@ -19,6 +19,6 @@ Las gymkhanas consitirán en visitar puntos físicos localizados en un mapa y, d
 ## Roles
 + **CEO**: Alejandro Mosteiro
 + **CTO**: Carlos Miguel
-+ **Sensórica y geolocalización**: Rafael Alcalde Azpiazu
++ **Sensórica y geolocalización**: Rafael Alcalde
 + **Social Media y API's**: Iago López
 + **UX**: Aida Vidal
