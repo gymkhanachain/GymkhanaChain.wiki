@@ -5,8 +5,8 @@
 * Nombre del grupo: **GymkhanaChain Inc.**
 
 ## Roles:
-+ **CEO**:
-+ **CTO**:
++ **CEO**: Alejandro Mosteiro
++ **CTO**: Carlos Miguel
 + **Sensórica y geolocalización**: Rafael Alcalde Azpiazu
-+ **Social Media y API's**:
-+ **UX**:
++ **Social Media y API's**: Iago López
++ **UX**: Aida Vidal
