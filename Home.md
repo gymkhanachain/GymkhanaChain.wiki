@@ -14,8 +14,9 @@ Las gymkhanas consitirán en visitar puntos físicos localizados en un mapa y, d
 * Participación en las gymkhanas
 * Gestión y visualización de las gymkhanas en las que se está tomando parte
 * Búsqueda de las gymkhanas más cercanas al usuario
+* Los checkpoints de paso por los puntos de cada gymkhana quedarán registrados en blockchain 
 
-## Roles:
+## Roles
 + **CEO**: Alejandro Mosteiro
 + **CTO**: Carlos Miguel
 + **Sensórica y geolocalización**: Rafael Alcalde Azpiazu
