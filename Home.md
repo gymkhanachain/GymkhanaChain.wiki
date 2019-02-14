@@ -1,8 +1,19 @@
 # GymkhanaChain
 
-*Descripción del proyecto*
+Nombre del grupo: **GymkhanaChain Inc.**
 
-* Nombre del grupo: **GymkhanaChain Inc.**
+## Descripción del proyecto
+En este proyecto se va a desarrollar una aplicación que permitirá la creación de gymkhanas. Éstas podrán ser completadas total o parcialmente por el resto de usuarios, recibiendo premios tras su finalización.
+
+Las gymkhanas consitirán en visitar puntos físicos localizados en un mapa y, dependiendo del tipo de gymkhana que sea, se tendrán que recorrer todos los puntos total o parcialmente de forma ordenada o aleatoria.
+
+### Funcionalidades básicas
+
+* Creación y gestión de gymkhanas
+* Seguimiento del progreso de participantes
+* Participación en las gymkhanas
+* Gestión y visualización de las gymkhanas en las que se está tomando parte
+* Búsqueda de las gymkhanas más cercanas al usuario
 
 ## Roles:
 + **CEO**: Alejandro Mosteiro
