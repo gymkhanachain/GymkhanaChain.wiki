@@ -17,6 +17,10 @@ Las búsquedas han sido realizadas en el _PlayStore_ en febrero de 2019.
 * Número de descargas bajo. Solo 17 valoraciones.
 * La empresa es de Coruña, así que casi todos los eventos están en Coruña.
 
+### Capturas de pantalla
+
+[[images/dogoPlay/capturas.png]]
+
 ## FonKana
 [FonKana](https://play.google.com/store/apps/details?id=com.zuinqstudio.fonkana&hl=es), aplicación multiplataforma (Android, iOS y Windows Phone) que permite crear gymkhanas. También tienen una [web](http://www.fonkana.com/public/index.php) disponible.
 
@@ -33,8 +37,12 @@ Al abrir la aplicación, se muestra un listado de las gymkhanas activas, de form
 
 Parece que está un poco abandonada, ya que la última "fonkana" que se muestra es del 22 de septiembre del 2018; además, la última actualización en la Play Store es del 1 de marzo del 2018. La app de Android no es muy responsiva, tiene bastantes bugs.
 
+### Capturas
+
+[[images/fonKana/capturas.png]]
+
 ## Corre!
-[Corre!](https://play.google.com/store/apps/details?id=com.pumpun.corre) es una app orientada a empresas: propone actividades y retos inter-empresariales usando elementos de ludificación: eventos que sirven tanto para dinámicas de equipo en empresas como para publicitar y dar visibilidad a marcas comerciales de cara al público. 
+[Corre!](https://play.google.com/store/apps/details?id=com.pumpun.corre) es una app orientada a empresas: propone actividades y retos inter-empresariales usando elementos de ludificación: eventos que sirven tanto para dinámicas de equipo en empresas como para publicitar y dar visibilidad a marcas comerciales de cara al público.
 
 ### Funcionalidades
 * Localización y seguimiento por gps, en exteriores e interiores.
@@ -50,6 +58,10 @@ Parece que está un poco abandonada, ya que la última "fonkana" que se muestra 
 * Informe realizado sobre el papel y los menús de la aplicación, debido a que esta no funciona (ver imágenes).
 * Permisos solicitados: Ubicación por gps, acceso a multimedia y lectura escritura en memoria, conexión a internet: acceso completo a la red, cámara, permisos para sacar fotos y videos.
 
+### Capturas
+
+[[images/Corre!/capturas.png]]
+
 ## Literapolis BCN
 [Literapolis BCN](https://play.google.com/store/apps/details?id=cat.bcn.bcnauta) es una aplicación cultural de la ciudad de barcelona. El juego vincula novelas con itinerarios por sitios emblemáticos de la ciudad en la que transcurre la acción y está ambientada la historia.
 
@@ -62,6 +74,10 @@ Parece que está un poco abandonada, ya que la última "fonkana" que se muestra 
 ### Detalles
 * Cuenta con la colaboración/consentimiento de autores, editoriales, librerías y organismos educativos. Algunos itinerarios o novelas necesitan el ISBN de un libro para desbloquear.
 
+### Capturas
+
+[[images/Literapolisbcn/capturas.png]]
+
 ## Aventuras por Albacete
 [Aventuras por Albacete](https://play.google.com/store/apps/details?id=com.estudioalfa.aventurasporalbacete) es una app más destinada a turismo de Albacete y alrededores. Todas las gymkhanas ya están definidas.
 
@@ -70,8 +86,12 @@ Parece que está un poco abandonada, ya que la última "fonkana" que se muestra 
 * En los destinos se encuentran pruebas
 * Si ganas consigues trofeos que los puedes ver en realidad virtual.
 * Al ganar la gymkana, puedes ganar premios
-* Los trofeos se pueden imprimir si contactas con aventuras por albacete. 
-* Contiene ranking
+* Los trofeos se pueden imprimir si contactas con aventuras por albacete.
+* Contiene rankings.
+
+### Capturas
+
+[[images/Aventuras por Albacete/capturas.png]]
 
 ## Strayboots
 [Strayboots](https://play.google.com/store/apps/details?id=com.strayboots.go), aplicación para organización de eventos grupales de todo tipo (búsquedas del tesoro y actividades en grupo). Disponible para iOS y Android, además de disponer de [versión web](https://www.strayboots.com/).
@@ -81,7 +101,7 @@ Ofrece la posibilidad de crear eventos personalizados:
 * Colores y logos personalizados
 * Crear mensajes de inicio y fin de actividad
 * Gestionar equipos
-* Adición de preguntas 
+* Adición de preguntas
 * Monitorizar el evento en tiempo real
 * Marcadores en tiempo real
 * Mapas interactivos
@@ -101,6 +121,10 @@ Ellos se encargan de organizar el evento, para lo que hay que ponerse en contact
 ### Detalles
 La aplicación móvil sólo se puede utilizar con un código de activación, que supongo que lo proporcionan una vez han creado el evento. Sólo está disponible en USA, Australia y en algunos países de Europa (no aparece España).
 
+### Capturas
+
+[[images/Strayboots/capturas.png]]
+
 ## Ingress
 [Ingress](https://play.google.com/store/apps/details?id=com.nianticproject.ingress) es una app donde dos facciones luchan para poder controlar la mente de las personas. Se hackean portales y se unen para crear áreas de control mental.
 
@@ -114,6 +138,10 @@ La aplicación móvil sólo se puede utilizar con un código de activación, que
 ### Detalles
 Cuenta con eventos en el mundo real creados por Niantic.
 
+### Capturas
+
+[[images/Ingress/capturas.png]]
+
 ## Field trip
 [Field trip](https://play.google.com/store/apps/details?id=com.nianticproject.scout), aplicación pensada para que se use como guía turístico.
 
@@ -124,6 +152,10 @@ Cuenta con eventos en el mundo real creados por Niantic.
 
 ### Detalles
 No funciona demasiado bien. Da la sensación de que no hay demasiada información en la aplicación. Ejecutando la aplicación desde Coruña, para la sección de “comida” los establecimientos más cercanos que muestra son en Oporto.
+
+### Capturas
+
+[[images/Field trip/capturas.png]]
 
 ## Almería en tu mano
 [Almería en tu mano](https://play.google.com/store/apps/details?id=es.almeriaentumano.android) contiene una serie de acertijos en ciertos puntos de interés del casco histórico de Almería. Está pensado como un guía turístico.
@@ -136,8 +168,12 @@ No funciona demasiado bien. Da la sensación de que no hay demasiada informació
 ### Detalles
 Lleva sin actualizarse 5 años.
 
+### Capturas
+
+[[images/Almería en tu mano/capturas.png]]
+
 ## Geocaching
-[Geocaching](https://play.google.com/store/apps/details?id=com.groundspeak.geocaching.intro) trata de buscar tesoros escondidos a lo largo de todo el mundo. 
+[Geocaching](https://play.google.com/store/apps/details?id=com.groundspeak.geocaching.intro) trata de buscar tesoros escondidos a lo largo de todo el mundo.
 
 ### Funcionalidades
 * Geoposicionamiento para mostrar los tesoros a tu alrededor.
@@ -147,6 +183,10 @@ Lleva sin actualizarse 5 años.
 * Cálculo de rutas al Geocaché a través de Google.
 * Cálculo de distancia al Geocaché.
 * Brújula.
-* Listas de Geocachés encontrados, favoritos. 
+* Listas de Geocachés encontrados, favoritos.
 * Buscadores por lugar, código postal o distintos tipos de códigos (código del Geocaché, código del rastreable o código del GeoTour).
 * Geocachés premium. Son los que tienen una dificultad mayor de 2.
+
+### Capturas
+
+[[images/Geocaching/capturas.png]]
