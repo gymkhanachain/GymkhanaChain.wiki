@@ -170,7 +170,7 @@ Lleva sin actualizarse 5 años.
 
 ### Capturas
 
-[[images/Almería en tu mano/capturas.png]]
+[[images/Almeria en tu mano/capturas.png]]
 
 ## Geocaching
 [Geocaching](https://play.google.com/store/apps/details?id=com.groundspeak.geocaching.intro) trata de buscar tesoros escondidos a lo largo de todo el mundo.
