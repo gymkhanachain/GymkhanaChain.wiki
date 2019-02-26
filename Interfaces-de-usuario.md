@@ -2,15 +2,23 @@
 ### Pantalla de carga
 La pantalla de carga será lo que se muestre cuando se inicie la aplicación mientras ésta carga su contenido.
 
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/1_PantallaCarga.PNG" width="230" height="430" />
+
 ### Pantalla principal
 En la pantalla principal, el usuario podrá ver las gymkhanas más cercanas a su posición actual, además de poder desplazarse por el mapa y buscar un lugar concreto.
 Desde el menú se podrá desplazar a las diferentes partes de la aplicación, como la lista de gymkhanas creadas, las gymkhanas en las que se ha participado o las que se han guardado. Además también se podrá acceder a los ajustes y cerrar la sesión actual.
 
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/2_PantallaPrincipal.PNG" width="460" height="430" />
+
 ### Perfil de usuario
 En el perfil de usuario se podrán ver los detalles de cada persona, tales como el nombre de usuaio, el número de gymkhanas  en las que ha participado o los puntos "capturados"; además de otra información como el nivel o los logros conseguidos.
 
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/4_Perfil.PNG" width="230" height="430" />
+
 ### Mis gymkhanas
 Desde la pantalla de "mis gymkhanas" se listarán las gymkhanas que han sido creadas por el usuario. En esta ventana se podrán editar las gymkhanas actuales o se podrán crear gymkhanas nuevas.
+
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/5_MisGymkhanas.PNG" width="230" height="430" />
 
 ### Crear/Editar gymkhana
 En esta vista se podrá crear o editar una gymkhana. 
@@ -19,7 +27,11 @@ Está dividida en tres partes:
 * Puntos GIS: en esta parte se podrá añadir, eliminar y editar cada _checkpoint _de la gymkhana; especificando además los detalles de cada uno de los puntos.
 * Privacidad: datos específicos de la gymkhana. Esta parte estará restringida y ofrecerá más funcionalidades a los usuarios _premium_.
 
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/6_1_Crear_EditarGymkhana_General.PNG" width="690" height="430" />
+
 ### Detalles de una gymkhana
 En esta pantalla se podrán ver los detalles concretos de cada gymkhana.
+
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/7_DetallesGymkhana.PNG" width="230" height="430" />
 
 ## UIs
