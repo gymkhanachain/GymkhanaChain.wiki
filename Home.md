@@ -1,7 +1,9 @@
+[[/images/otter.PNG]]
+
 ## Índice
 * [Arquitectura de comunicaciones](https://github.com/Aletibazo/GymkhanaChain/wiki/Arquitectura-de-comunicaciones)
 * [Estado del arte](https://github.com/Aletibazo/GymkhanaChain/wiki/Estado-del-arte)
-* [Interfaces de la usuario](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario)
+* [Interfaces de usuario](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario)
 
 # GymkhanaChain
 
