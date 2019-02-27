@@ -21,7 +21,7 @@ Desde la pantalla de "mis gymkhanas" se listarán las gymkhanas que han sido cre
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/5_MisGymkhanas.PNG" width="230" height="430" />
 
 ### Crear/Editar gymkhana
-En esta vista se podrá crear o editar una gymkhana. 
+En esta vista se podrá crear o editar una gymkhana.
 Está dividida en tres partes:
 * Detalles generales: datos de la gymkhana como imagen, nombre, tipo de gymkhana, especificar si es o no accesible, etc.
 * Puntos GIS: en esta parte se podrá añadir, eliminar y editar cada _checkpoint _de la gymkhana; especificando además los detalles de cada uno de los puntos.
@@ -35,3 +35,9 @@ En esta pantalla se podrán ver los detalles concretos de cada gymkhana.
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/7_DetallesGymkhana.PNG" width="230" height="430" />
 
 ## UIs
+
+### Pantalla Principal
+
+La pantalla se ha creado siguiendo la plantilla de Basic Activity, que ya da hecha la barra superior y un botón flotante. Lo que se ha añadido es un RecyclerView en la parte de debajo que contiene tarjetas para cada una de las ventanas y se ha añadido un botón encima del que ya existía. A su vez se ha añadido un Fragment de Google Maps, representando el mapa que existe en el mockup.
+
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/PantallaPrincipal.png" height="430" />
