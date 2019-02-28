@@ -41,3 +41,14 @@ En esta pantalla se podrán ver los detalles concretos de cada gymkhana.
 La pantalla se ha creado siguiendo la plantilla de Basic Activity, que ya da hecha la barra superior y un botón flotante. Lo que se ha añadido es un RecyclerView en la parte de debajo que contiene tarjetas para cada una de las ventanas y se ha añadido un botón encima del que ya existía. A su vez se ha añadido un Fragment de Google Maps, representando el mapa que existe en el mockup.
 
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/PantallaPrincipal.png" height="430" />
+
+### Crear/Editar gymkhana
+
+Creada una actividad del tipo "Tabbed Activity", a la que se añade un _TabLayout_ para mostrar el nombre de cada vista a mostrar. Para cada pestaña se crea un fragmento independiente, que permite interactuar con el interfaz.
+
+* Detalles generales.
+
+En el layout de este fragmento se usa un _NestedScrollView_ para permitir desplazamiento en caso de que el contenido se salga de la pantalla, y luego todos los elementos visibles están dentro de un _ConstraintLayout_.
+
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/Crear_Gymkhana_General.png" height="430" />
+
