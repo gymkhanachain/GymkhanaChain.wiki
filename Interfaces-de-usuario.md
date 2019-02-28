@@ -58,4 +58,4 @@ Creada una actividad del tipo "Tabbed Activity", a la que se añade un _TabLayou
 * Detalles generales.
 Se han utilizado elementos como Spinners junto a código, CheckBox, etiquetas, etc para crear este fragmento. Todos los elementos visibles están dentro de un _ConstraintLayout_.
 
-<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/Crear_Gymkhana_Privacidad.jpg" height="430" />
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/Edit_Gymkhana_Privacidad.jpg" height="430" />
