@@ -61,4 +61,4 @@ Se han utilizado elementos como Spinners junto a código, CheckBox, etiquetas, e
 Esta pantalla se ha realizado siguiendo la plantilla de Basic activity que proporciona de base el layout de barra de app. El content se compone de  activity landing para las imágenes junto con el resto de etiquetas y controles aunados en un Constraint layout global. 
 
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/PantallaPerfil.jpg"
-height="430" />
+height="430"/>
