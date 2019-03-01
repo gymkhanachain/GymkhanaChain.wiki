@@ -53,6 +53,6 @@ En el layout de este fragmento se usa un _NestedScrollView_ para permitir despla
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/Crear_Gymkhana_General.png" height="430" />
 
 ### Crear/Editar gymkhana - Privacidad
-Se han utilizado elementos como Spinners junto a código, CheckBox, etiquetas, etc para crear este fragmento. Todos los elementos visibles están dentro de un _ConstraintLayout_. Para cada pestaña se crea un fragmento independiente, que permite interactuar con el interfaz.
+Se han utilizado elementos como Spinners junto a código, CheckBox, etiquetas, etc para crear este fragmento. Todos los elementos visibles están dentro de un _ConstraintLayout_.
 
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/Editar_Gymkhana_Privacidad.jpg" height="430" />
