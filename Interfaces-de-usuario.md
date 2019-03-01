@@ -59,3 +59,5 @@ Se han utilizado elementos como Spinners junto a código, CheckBox, etiquetas, e
 
 ### Perfil de usuario
 Esta pantalla se ha realizado siguiendo la plantilla de Basic activity que proporciona de base el layout de barra de app. El content se compone de  activity landing para las imágenes junto con el resto de etiquetas y controles aunados en un Constraint layout global. 
+
+[[images/UIs/PantallaPerfil.jpg]]
