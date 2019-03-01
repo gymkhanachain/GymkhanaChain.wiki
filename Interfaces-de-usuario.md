@@ -56,3 +56,6 @@ En el layout de este fragmento se usa un _NestedScrollView_ para permitir despla
 Se han utilizado elementos como Spinners junto a código, CheckBox, etiquetas, etc para crear este fragmento. Todos los elementos visibles están dentro de un _ConstraintLayout_.
 
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/Editar_Gymkhana_Privacidad.jpg" height="430" />
+
+### Perfil de usuario
+Esta pantalla se ha realizado siguiendo la plantilla de Basic activity que proporciona de base el layout de barra de app. El content se compone de  activity landing para las imágenes junto con el resto de etiquetas y controles aunados en un Constraint layout global. 
