@@ -66,5 +66,5 @@ height="430" />
 ### Detlles gymkhana
 En esta pantalla se ha usado la plantilla base _ConstraintLayout_, sobre la que se han ido añadiendo un _mapView_ para mostrar el mapa en el fondo de la pantalla, un _cardView_ sobre el que se muestran los botones y un _imageView_ que en el futuro tendrá la imagen definida por el usuario para esa gymkhana.
 
-<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/DetallesGymkhana.jpg"
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/UIs/DetalleGymkhana.jpg"
 height="430" />
