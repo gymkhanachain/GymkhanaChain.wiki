@@ -61,7 +61,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0pky">Created</td>
-    <td class="tg-c3ow" colspan="2"> Cuando se crea la actividad, arrancamos el inicio de sesión y otros procesos que se ejecutarán una vez para preparar la aplicación. Cargamos el primer fragmento a mostrar, que puede ser 'LoginFragment' o 'MapFragment' </td>
+    <td class="tg-c3ow" colspan="2"> Cuando se crea la actividad, arrancamos el inicio de sesión y otros procesos que se ejecutarán una vez para preparar la aplicación (localización). Lanzamos el primer fragmento a mostrar, que puede ser 'LoginFragment' o 'MapFragment' </td>
   </tr>
   <tr>
     <td class="tg-0pky">Started</td>
@@ -77,6 +77,6 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0lax">Stopped</td>
-    <td class="tg-0lax" colspan="2"> Guardamos el estado actual de la aplicación para que se pueda recuperar en caso de ejecutarse onRestart(). </td>
+    <td class="tg-0lax" colspan="2"> Guardamos el estado actual de la aplicación para que se pueda recuperar en caso de ejecutarse onRestart(). Nos quedamos con el fragmento que se está ejecutando, datos sobre la partida en curso si procede... </td>
   </tr>
 </table>
