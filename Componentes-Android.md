@@ -50,3 +50,33 @@ En principio no hay: nuestra aplicación no proporciona información que sea út
 ## Descripción de estados
 
 Para cada componente, describimos el comportamiento a lo largo de su ciclo de vida.
+
+<table class="tg">
+  <tr>
+    <th class="tg-0pky">Actividad 'MainActivity'</th>
+    <th class="tg-c3ow" colspan="2"> Actividad que se carga al iniciar la aplicación, que muestra el interfaz principal desde el que acceder a todas las funcionalidades </th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2"> Cuando se crea la actividad, arrancamos el inicio de sesión y otros procesos que se ejecutarán una vez para preparar la aplicación. Cargamos el primer fragmento a mostrar, que puede ser 'LoginFragment' o 'MapFragment' </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> Aquí podríamos inicializar código que permita mantener el interfaz de usuario. </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started). También se lanza en el fragmento activo en este momento, por lo que éste actualizará el interfaz. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2"> Liberamos recursos que se estén utilizando en este momento, como por ejemplo la localización. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2"> Guardamos el estado actual de la aplicación para que se pueda recuperar en caso de ejecutarse onRestart(). </td>
+  </tr>
+</table>
