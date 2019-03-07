@@ -69,7 +69,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0pky">Resumed</td>
-    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started). También se lanza en el fragmento activo en este momento, por lo que éste actualizará el interfaz. </td>
+    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started). También se encarga de gestionar los fragmentos, cambiando de uno a otro en función de la lógica de cada uno. </td>
   </tr>
   <tr>
     <td class="tg-0lax">Paused</td>
