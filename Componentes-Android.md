@@ -300,3 +300,44 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
 </table>
 
+<table class="tg">
+  <tr>
+    <th class="tg-0pky">Fragmento 'PrivacyGymkFragment'</th>
+    <th class="tg-c3ow" colspan="2"> Fragmento que permite al usuario editar información relativa a la privacidad de su gymkhana, así como el tipo de gymkhana.</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Attached</td>
+    <td class="tg-c3ow" colspan="2"> Comprobamos que la actividad que gestiona este fragmento ha implementado su interfaz. En caso contrario no se podrá pasar al siguiente estado. Se crea el listener para el interfaz. </td>
+  </tr>
+  <tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2">Iniciamos la lista con toda la información relativa a la privacidad de la gymkhana, así como el tipo de gymkhana. </td>
+  </tr>
+    <td class="tg-0lax">ViewCreated</td>
+    <td class="tg-0lax" colspan="2"> Cargamos la vista de este fragmento desde el archivo de layout que corresponda. </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2">  </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2"> Liberamos recursos que se estén utilizando en este momento. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2">Guardamos la información que se esté modificando por si se destruye el fragmento.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Detached</td>
+    <td class="tg-0lax" colspan="2"> Liberamos el listener del fragmento. </td>
+  </tr>
+</table>
