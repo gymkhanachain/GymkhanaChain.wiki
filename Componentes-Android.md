@@ -110,3 +110,45 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
     <td class="tg-0lax" colspan="2"> Guardamos el estado actual de la aplicación para que se pueda recuperar en caso de ejecutarse onRestart().</td>
   </tr>
 </table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-0pky">Fragmento 'MapFragment'</th>
+    <th class="tg-c3ow" colspan="2"> Fragmento que muestra un mapa, tanto para la pantalla principal como para cuando estamos participando en una gymkhana </th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Attached</td>
+    <td class="tg-c3ow" colspan="2"> Comprobamos que la actividad que gestiona este fragmento ha implementado su interfaz. En caso contrario no se podrá pasar al siguiente estado. Se crea el listener para el interfaz. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">ViewCreated</td>
+    <td class="tg-0lax" colspan="2"> Cargamos la vista de este fragmento desde el archivo de layout que corresponda e inicializamos las interacciones con el mapa. </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2">  Iniciamos la vista del mapa con la información previa, si existe, sobre geolocalización, clasificación, otros participantes, etc. </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> Aquí podríamos inicializar código que permita mantener el interfaz de usuario. </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2">  </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2"> Liberamos recursos que se estén utilizando en este momento, como por ejemplo la localización. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2"> Guardamos el estado de la partida para poderla recuperar en caso de que se destruya el fragmento. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Detached</td>
+    <td class="tg-0lax" colspan="2"> Liberamos el listener del fragmento. </td>
+  </tr>
+</table>
