@@ -113,6 +113,36 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
 
 <table class="tg">
   <tr>
+    <th class="tg-0pky">Actividad 'ProfileActivity'</th>
+    <th class="tg-c3ow" colspan="2"> Actividad que se carga al entrar en el perfil de usuario, permitiendo ver y modificar su información.</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2"> Cuando se crea la actividad, cargamos los distintos datos que se mostrarán al usuario acerca de su información personal.</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal, permitiendo al usuario ver sus información y modificarla. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started).</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2"> Liberamos recursos que se estén utilizando en este momento, como por ejemplo la localización. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2"> Guardaremos las distintas modificaciones realizadas para que se pueda recuperar en caso de ejecutarse onRestart().</td>
+  </tr>
+</table>
+
+<table class="tg">
+  <tr>
     <th class="tg-0pky">Fragmento 'SessionInitFragment'</th>
     <th class="tg-c3ow" colspan="2"> Fragmento que permite el inicio de sesión en caso de que no se haya iniciado.</th>
   </tr>
