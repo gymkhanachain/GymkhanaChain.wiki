@@ -47,6 +47,9 @@ En principio no hay: nuestra aplicación no proporciona información que sea út
 ### Broadcast Receiver
 * Maps -> Compartir punto -> Abrir con nuestra app para crear gymkhana
 
+### Relacion entre los componentes
+[[images/RelacionComponentes.png]]
+
 ## Descripción de estados
 
 Para cada componente, describimos el comportamiento a lo largo de su ciclo de vida.
