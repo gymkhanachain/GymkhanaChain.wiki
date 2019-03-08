@@ -166,7 +166,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0lax">Paused</td>
-    <td class="tg-0lax" colspan="2"> Liberamos recursos que se han estado usando, estos variarán en función del tipo de punto de control. </td>
+    <td class="tg-0lax" colspan="2"> Si procede se liberan recursos que se han estado usando (sensores, geolocalización) en función del tipo de punto de control del que se trate. </td>
   </tr>
   <tr>
     <td class="tg-0lax">Stopped</td>
@@ -177,7 +177,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
 <table class="tg">
   <tr>
     <th class="tg-0pky">Actividad 'CreateGymkActivity'</th>
-    <th class="tg-c3ow" colspan="2"> Actividad que se carga al entrar en creado o edición de gymkana desde listado para crear o editar una nueva</th>
+    <th class="tg-c3ow" colspan="2"> Actividad que se carga al entrar en creado o edición de gymkana desde listado y donde se creara una nueva o se editará la seleccionada</th>
   </tr>
   <tr>
     <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
@@ -197,7 +197,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0lax">Paused</td>
-    <td class="tg-0lax" colspan="2"> Liberamos recursos que se han estado usando, estos variarán en función del tipo de punto de control. </td>
+    <td class="tg-0lax" colspan="2"> Liberamos recursos que se han estado usando como geolocalización.</td>
   </tr>
   <tr>
     <td class="tg-0lax">Stopped</td>
