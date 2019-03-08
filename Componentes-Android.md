@@ -95,11 +95,11 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0pky">Started</td>
-    <td class="tg-c3ow" colspan="2">  </td>
+    <td class="tg-c3ow" colspan="2"> </td>
   </tr>
   <tr>
     <td class="tg-0pky">Resumed</td>
-    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started).</td>
+    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal, permitiendo al usuario ver sus ajustes y modificarlos. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started).</td>
   </tr>
   <tr>
     <td class="tg-0lax">Paused</td>
@@ -107,7 +107,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0lax">Stopped</td>
-    <td class="tg-0lax" colspan="2"> Guardamos el estado actual de la aplicación para que se pueda recuperar en caso de ejecutarse onRestart().</td>
+    <td class="tg-0lax" colspan="2"> Guardaremos las distintas modificaciones realizadas para que se pueda recuperar en caso de ejecutarse onRestart().</td>
   </tr>
 </table>
 
