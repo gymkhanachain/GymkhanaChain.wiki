@@ -4,9 +4,9 @@ Detallamos los distintos componentes con los que construiremos la App (Activitie
 
 ## Componentes de la App
 
-Decidimos utilizar una Actividad principal, que contiene el funcionamiento base de la aplicación (muestra gymkhanas cercanas, permite unirse a ellas y lanzar el resto de actividades) y manejará las vistas de "Pantalla de carga", "Pantalla principal" y "Mis gymkhanas" definidas en [Interfaces de usuario](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario) en forma de Fragmentos. 
+Decidimos utilizar una Actividad principal, que contiene el funcionamiento base de la aplicación (muestra gymkhanas cercanas, permite unirse a ellas y lanzar el resto de actividades) y manejará las vistas de "Pantalla de carga", "Pantalla principal" y "Mis gymkhanas" definidas en [Interfaces de usuario](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario) en forma de Fragmentos.
 
-Una segunda Actividad mostrará los datos del perfil de usuario, que se corresponde con la vista "Perfil de usuario". 
+Una segunda Actividad mostrará los datos del perfil de usuario, que se corresponde con la vista "Perfil de usuario".
 
 La vista "Crear / Editar gymkhana" estará representada como una Activity y tres fragmentos, uno para cada pestaña.
 
@@ -28,11 +28,11 @@ Por último, hemos decidido implementar un Servicio que comprobará en segundo p
 ### Lista de fragments
 * Inicio sesión
 * Pantalla principal _(mapa con lista de gymkhanas, etc)_
-* Lista de gymkhanas 
+* Lista de gymkhanas
 * Detalles gymkhana: _estas subdivisiones aún están por definir (Fragment vs CardView)_
-  * Información gymkhana 
+  * Información gymkhana
   * Información punto de la gymkhana
-* Búsqueda avanzada de gymkhanas 
+* Búsqueda avanzada de gymkhanas
 * Diálogo reportar gymkhana/punto/usuario con diferentes opciones
 * Detalles gymkhana _(dentro de Crear/editar gymkhana)_
 * Puntos GIS
@@ -413,5 +413,131 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   <tr>
     <td class="tg-0lax">Detached</td>
     <td class="tg-0lax" colspan="2"> Liberamos el listener del fragmento. </td>
+  </tr>
+</table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-0pky">Fragmento 'DetailsGymkFragment'</th>
+    <th class="tg-c3ow" colspan="2">Fragmento que permite al usuario ver y editar información general de la gymkhana como el nombre, la imagen y el tipo de gymkhana.</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Attached</td>
+    <td class="tg-c3ow" colspan="2">Comprobamos que la actividad que gestiona este fragmento ha implementado su interfaz. En caso contrario no se podrá pasar al siguiente estado. Se crea el listener para el interfaz.</td>
+  </tr>
+  <tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2">Iniciamos la lista con el tipo de gymkhana.</td>
+  </tr>
+    <td class="tg-0lax">ViewCreated</td>
+    <td class="tg-0lax" colspan="2">Cargamos la vista de este fragmento desde el archivo de layout que corresponda.</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2">  </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2">Liberamos recursos que se estén utilizando en este momento. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2">Guardamos la información que se esté modificando por si se destruye el fragmento.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Detached</td>
+    <td class="tg-0lax" colspan="2">Liberamos el listener del fragmento. </td>
+  </tr>
+</table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-0pky">Fragmento 'InfoGymkFragment'</th>
+    <th class="tg-c3ow" colspan="2">Fragmento que permite al usuario ver información general de la gymkhana como el nombre, la imagen y el tipo de gymkhana, así como unirse a una Gymkhana, guardarla o reportarla.</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Attached</td>
+    <td class="tg-c3ow" colspan="2">Comprobamos que la actividad que gestiona este fragmento ha implementado su interfaz. En caso contrario no se podrá pasar al siguiente estado. Se crea el listener para el interfaz.</td>
+  </tr>
+  <tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2">Iniciamos la lista con el tipo de gymkhana.</td>
+  </tr>
+    <td class="tg-0lax">ViewCreated</td>
+    <td class="tg-0lax" colspan="2">Cargamos la vista de este fragmento desde el archivo de layout que corresponda.</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2">Se permite activar una gymkhana, guardarla o reportarla. Si se pulsa un punto de la gymkhana se actualiza la tarjeta con la información del punto.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2">Liberamos recursos que se estén utilizando en este momento.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2"></td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Detached</td>
+    <td class="tg-0lax" colspan="2">Liberamos el listener del fragmento. </td>
+  </tr>
+</table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-0pky">Fragmento 'ReportDialog'</th>
+    <th class="tg-c3ow" colspan="2">Diálogo que mostrará una lista de opciones por las que reportar y un mensaje.</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Attached</td>
+    <td class="tg-c3ow" colspan="2">Comprobamos que la actividad que gestiona este diálogo ha implementado su interfaz. En caso contrario no se podrá pasar al siguiente estado. Se crea el listener para el interfaz.</td>
+  </tr>
+  <tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2">Iniciamos la lista con el tipo de reporte.</td>
+  </tr>
+    <td class="tg-0lax">ViewCreated</td>
+    <td class="tg-0lax" colspan="2">Cargamos la vista de este diálogo desde el archivo de layout que corresponda.</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2">Liberamos recursos que se estén utilizando en este momento.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2">Guardamos la información que se esté modificando por si se destruye el diálogo.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Detached</td>
+    <td class="tg-0lax" colspan="2">Liberamos el listener del diálogo. </td>
   </tr>
 </table>
