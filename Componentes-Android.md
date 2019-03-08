@@ -129,7 +129,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0pky">Resumed</td>
-    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal, permitiendo al usuario ver sus información y modificarla. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started).</td>
+    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal, permitiendo al usuario ver su información y poder modificar parte de ella. Recargamos el estado de la aplicación en caso de volver del estado Paused o Stopped (a través de Started).</td>
   </tr>
   <tr>
     <td class="tg-0lax">Paused</td>
