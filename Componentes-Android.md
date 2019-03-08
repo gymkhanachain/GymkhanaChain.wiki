@@ -146,7 +146,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
 
 <table class="tg">
   <tr>
-    <th class="tg-0pky">Actividad 'CheckPointActivity'</th>
+    <th class="tg-0pky">Actividad 'PointActivity'</th>
     <th class="tg-c3ow" colspan="2"> Actividad que se carga al encontrarse un jugador cerca de un punto de control sin completar de la gymkana en la que participa.</th>
   </tr>
   <tr>
@@ -173,6 +173,38 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
     <td class="tg-0lax" colspan="2"> Se capturan y guardan las operaciones de la prueba realizadas y el estado de la misma para que se pueda recuperar en onRestart().</td>
   </tr>
 </table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-0pky">Actividad 'CreateGymkActivity'</th>
+    <th class="tg-c3ow" colspan="2"> Actividad que se carga al entrar en creado o edición de gymkana desde listado para crear o editar una nueva</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2"> Cuando se crea la actividad, se recuperan la información de la gymkana si esta en modo edición y se instancian los fragmentos relacionados a esta.</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2"> Estado de ejecución de la aplicación normal, se muestra al usuario el formulario edición, los controles para editar detalles, puntos y privacidad y la información de la gymkana si ya estaba creada.
+</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2"> Liberamos recursos que se han estado usando, estos variarán en función del tipo de punto de control. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2"> Se guardan los cambios realizados hasta el momento en el formulario para que se pueda recuperar en caso de ejecutarse onRestart(), se guarda el estado de los fragmentos de edición sobre los que se estaban haciendo modificaciones.</td>
+  </tr>
+</table>
+
 
 <table class="tg">
   <tr>
