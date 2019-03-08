@@ -124,12 +124,12 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
     <td class="tg-c3ow" colspan="2"> Comprobamos que la actividad que gestiona este fragmento ha implementado su interfaz. En caso contrario no se podrá pasar al siguiente estado. Se crea el listener para el interfaz. </td>
   </tr>
   <tr>
-    <td class="tg-0lax">ViewCreated</td>
-    <td class="tg-0lax" colspan="2"> Cargamos la vista de este fragmento desde el archivo de layout que corresponda e inicializamos las interacciones con el mapa. </td>
-  </tr>
   <tr>
     <td class="tg-0pky">Created</td>
     <td class="tg-c3ow" colspan="2">  Iniciamos la vista del mapa con la información previa, si existe, sobre geolocalización, clasificación, otros participantes, etc. </td>
+  </tr>
+    <td class="tg-0lax">ViewCreated</td>
+    <td class="tg-0lax" colspan="2"> Cargamos la vista de este fragmento desde el archivo de layout que corresponda e inicializamos las interacciones con el mapa. </td>
   </tr>
   <tr>
     <td class="tg-0pky">Started</td>
