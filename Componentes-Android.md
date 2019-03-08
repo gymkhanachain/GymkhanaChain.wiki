@@ -147,7 +147,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
 <table class="tg">
   <tr>
     <th class="tg-0pky">Actividad 'CheckPointActivity'</th>
-    <th class="tg-c3ow" colspan="2"> Actividad que se carga al encontrarse un jugador cerca de un punto de control sin completar de la gymkana en curso.</th>
+    <th class="tg-c3ow" colspan="2"> Actividad que se carga al encontrarse un jugador cerca de un punto de control sin completar de la gymkana en la que participa.</th>
   </tr>
   <tr>
     <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
@@ -162,8 +162,7 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
   </tr>
   <tr>
     <td class="tg-0pky">Resumed</td>
-    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal, se muestra al usuario tanto controles de inicio como 
-	se recarga el estado en caso de tener que regresar desde Paused o Stopped mientras se ejecutaba la prueba.</td>
+    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal, se muestra al usuario tanto los controles de inicio de prueba como se recarga su estado en caso de tener que regresar desde Paused o Stopped mientras se ejecutaba la prueba.</td>
   </tr>
   <tr>
     <td class="tg-0lax">Paused</td>
