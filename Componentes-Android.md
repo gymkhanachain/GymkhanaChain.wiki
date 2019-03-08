@@ -146,6 +146,37 @@ Para cada componente, describimos el comportamiento a lo largo de su ciclo de vi
 
 <table class="tg">
   <tr>
+    <th class="tg-0pky">Actividad 'CheckPointActivity'</th>
+    <th class="tg-c3ow" colspan="2"> Actividad que se carga al encontrarse un jugador cerca de un punto de control sin completar de la gymkana en curso.</th>
+  </tr>
+  <tr>
+    <td class="tg-baqh" colspan="3" style="text-align: center;">Estados del ciclo de vida</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Created</td>
+    <td class="tg-c3ow" colspan="2"> Carga del contenido de la prueba al crear la actividad.</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Started</td>
+    <td class="tg-c3ow" colspan="2"> </td>
+  </tr>
+  <tr>
+    <td class="tg-0pky">Resumed</td>
+    <td class="tg-c3ow" colspan="2"> En este estado ejecutamos la aplicación de forma normal, se muestra al usuario tanto controles de inicio como 
+	se recarga el estado en caso de tener que regresar desde Paused o Stopped mientras se ejecutaba la prueba.</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Paused</td>
+    <td class="tg-0lax" colspan="2"> Liberamos recursos que se han estado usando, estos variarán en función del tipo de punto de control. </td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">Stopped</td>
+    <td class="tg-0lax" colspan="2"> Se capturan y guardan las operaciones de la prueba realizadas y el estado de la misma para que se pueda recuperar en onRestart().</td>
+  </tr>
+</table>
+
+<table class="tg">
+  <tr>
     <th class="tg-0pky">Fragmento 'SessionInitFragment'</th>
     <th class="tg-c3ow" colspan="2"> Fragmento que permite el inicio de sesión en caso de que no se haya iniciado.</th>
   </tr>
