@@ -15,7 +15,7 @@ También tenemos una Actividad para los puntos de una gymkhana, que permiten con
 Por último, hemos decidido implementar un Servicio que comprobará en segundo plano la geolocalización del usuario y enviará una notificación en caso de que éste se encuentre a X metros de una gymkhana activa. Además, este Servicio permitirá hacer el seguimiento de una gymkhana en curso cuando el usuario bloquea el dispositivo o cambia de aplicación, enviándole notificaciones en caso de que aparezca algún evento.
 
 ### Lista de actividades
-* Pantalla de carga -> MainActivity
+* Pantalla de carga -> MainActivity - **Posiblemente haya que realizar alguna actividad en background para recuperar la información de las gymkhanas**
 * Ajustes -> SettingsActivity
 * Perfil
 * Prueba al llegar al punto: cada tipo de punto tendría su actividad (de esta forma se puede modularizar fácilmente)
@@ -27,7 +27,7 @@ Por último, hemos decidido implementar un Servicio que comprobará en segundo p
 
 ### Lista de fragments
 * Inicio sesión
-* Pantalla principal _(mapa con lista de gymkhanas, etc)_
+* Pantalla principal _(mapa con lista de gymkhanas, etc)_ - **Posible actividad en background para las comprobaciones blockchain cuando se está en partida**
 * Lista de gymkhanas
 * Detalles gymkhana: _estas subdivisiones aún están por definir (Fragment vs CardView)_
   * Información gymkhana
