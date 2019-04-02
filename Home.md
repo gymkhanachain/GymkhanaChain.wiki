@@ -1,4 +1,4 @@
-[[/images/otter.PNG]]
+[[/images/otter.png]]
 
 ## Índice
 * [Arquitectura de comunicaciones](https://github.com/Aletibazo/GymkhanaChain/wiki/Arquitectura-de-comunicaciones)
@@ -24,7 +24,7 @@ Las gymkhanas consitirán en visitar puntos físicos localizados en un mapa y, d
 * Participación en las gymkhanas
 * Gestión y visualización de las gymkhanas en las que se está tomando parte
 * Búsqueda de las gymkhanas más cercanas al usuario
-* Los checkpoints de paso por los puntos de cada gymkhana quedarán registrados en blockchain 
+* Los checkpoints de paso por los puntos de cada gymkhana quedarán registrados en blockchain
 
 ## Roles
 + **CEO**: Alejandro Mosteiro
