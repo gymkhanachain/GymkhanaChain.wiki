@@ -6,7 +6,9 @@
 * [Interfaces de usuario](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario)
 * [Interfaces de usuario para tablets](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario-para-tablets)
 * [Componentes Android](https://github.com/Aletibazo/GymkhanaChain/wiki/Componentes-Android)
-* [Elementos multimedia](https://github.com/Aletibazo/GymkhanaChain/wiki/Elementos-multimedia)
+* [Funcionalidades de la aplicación](https://github.com/gymkhanachain/GymkhanaChain/wiki/Funcionalidades-de-la-aplicaci%C3%B3n):
+   * [Elementos multimedia](https://github.com/gymkhanachain/GymkhanaChain/wiki/Funcionalidades-de-la-aplicaci%C3%B3n#elementos-multimedia)
+   * [Funcionalidades de geolocalización](https://github.com/gymkhanachain/GymkhanaChain/wiki/Funcionalidades-de-la-aplicaci%C3%B3n#funcionalidades-de-geolocalizaci%C3%B3n)
 
 
 # GymkhanaChain
