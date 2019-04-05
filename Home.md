@@ -6,6 +6,7 @@
 * [Interfaces de usuario](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario)
 * [Interfaces de usuario para tablets](https://github.com/Aletibazo/GymkhanaChain/wiki/Interfaces-de-usuario-para-tablets)
 * [Componentes Android](https://github.com/Aletibazo/GymkhanaChain/wiki/Componentes-Android)
+* [Elementos multimedia](https://github.com/Aletibazo/GymkhanaChain/wiki/Elementos-multimedia)
 
 
 # GymkhanaChain
