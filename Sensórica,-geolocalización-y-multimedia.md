@@ -14,3 +14,11 @@ Adicionalmente, y como trabajo futuro (en caso de tener suficiente tiempo se imp
 
 * Crear una actividad que permita sacar una foto de un lugar para completar un punto de una gymkhana
 * Añadir funcionalidades de **realidad aumentada** para poder completar puntos de gymkhanas haciendo uso de estas
+
+# Funcionalidades de geolocalización
+
+En un primer análisis, identificamos tres funcionalidades de geolocalización:
+
+* Gymkhanas cercanas a la localización del usuario
+* Posicionamiento en tiempo real del usuario para hacer seguimiento de la gymkhana
+* Escoger puntos en el mapa al crear / editar gymkhanas
