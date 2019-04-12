@@ -10,11 +10,6 @@ Desde el menú se podrá desplazar a las diferentes partes de la aplicación, co
 
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/2_PantallaPrincipal.PNG" width="460" height="430" />
 
-### Perfil de usuario
-En el perfil de usuario se podrán ver los detalles de cada persona, tales como el nombre de usuaio, el número de gymkhanas  en las que ha participado o los puntos "capturados"; además de otra información como el nivel o los logros conseguidos.
-
-<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/4_Perfil.PNG" width="230" height="430" />
-
 ### Mis gymkhanas
 Desde la pantalla de "mis gymkhanas" se listarán las gymkhanas que han sido creadas por el usuario. En esta ventana se podrán editar las gymkhanas actuales o se podrán crear gymkhanas nuevas.
 
@@ -33,6 +28,22 @@ Está dividida en tres partes:
 En esta pantalla se podrán ver los detalles concretos de cada gymkhana.
 
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/7_DetallesGymkhana.PNG" width="230" height="430" />
+
+### Punto de gymkhana
+La pantalla de un punto de una gymkhana servirá para que el usuario pueda interactuar al llegar a punto un físico de la gymkhana en la que está participando.
+
+De momento solo habrá dos tipos de puntos: texto y quiz.
+
+ * Texto: el usuario podrá ver una imagen y leer el texto proporcionado por el creador de la gymkhana
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/PointActivity_text.PNG" width="230" height="430" />
+
+ * Quiz: el usuario podrá seleccionar una de las opciones para la pregunta propuesta para ese punto de la gymkhana
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/PointActivity_quiz.PNG" width="230" height="430" />
+
+### Perfil de usuario
+En el perfil de usuario se podrán ver los detalles de cada persona, tales como el nombre de usuaio, el número de gymkhanas  en las que ha participado o los puntos "capturados"; además de otra información como el nivel o los logros conseguidos.
+
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/4_Perfil.PNG" width="230" height="430" />
 
 ## UIs
 
