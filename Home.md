@@ -9,6 +9,7 @@
 * [Funcionalidades de la aplicación](https://github.com/gymkhanachain/GymkhanaChain/wiki/Funcionalidades-de-la-aplicaci%C3%B3n):
    * [Elementos multimedia](https://github.com/gymkhanachain/GymkhanaChain/wiki/Funcionalidades-de-la-aplicaci%C3%B3n#elementos-multimedia)
    * [Funcionalidades de geolocalización](https://github.com/gymkhanachain/GymkhanaChain/wiki/Funcionalidades-de-la-aplicaci%C3%B3n#funcionalidades-de-geolocalizaci%C3%B3n)
+   * [Necesidades / funcionalidades de almacenamiento](https://github.com/gymkhanachain/GymkhanaChain/wiki/Funcionalidades-de-la-aplicaci%C3%B3n)
 
 
 # GymkhanaChain
