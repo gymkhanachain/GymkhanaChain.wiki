@@ -22,3 +22,15 @@ En un primer análisis, identificamos tres funcionalidades de geolocalización:
 * Gymkhanas cercanas a la localización del usuario
 * Posicionamiento en tiempo real del usuario para hacer seguimiento de la gymkhana
 * Escoger puntos en el mapa al crear / editar gymkhanas
+
+# Necesidades / funcionalidades de almacenamiento
+
+Necesitaremos las siguientes funcionalidades de acceso a almacenamiento:
+
+* Acceso de escritura al almacenamiento externo del dispositivo para guardar las imágenes capturadas con la cámara.
+* Acceso al almacenamiento interno para guardar las preferencias de la aplicación mediante SharedPreferences
+
+Para guardar información de las gymkhanas y que los usuarios puedan acceder a éstas desarrollaremos una API Rest para que la App pueda realizar consultas contra el servidor. 
+Dentro del servidor, los datos estarán almacenados en una base de datos relacional (postgres, mariaDB, aún por definir).
+
+También guardaremos datos del progreso de los jugadores (nivel, logros, estadísticas...) con la API de Google Play Games Services.
