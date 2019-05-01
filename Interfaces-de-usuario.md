@@ -45,6 +45,22 @@ En el perfil de usuario se podrán ver los detalles de cada persona, tales como 
 
 <img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/4_Perfil.PNG" width="230" height="430" />
 
+### Búsqueda avanzada
+Desde la pantalla de búsqueda avanzada se ofrecen unos parámetros más exhaustivos para realizar búsquedas con filtros: nombre o localización de la gymkhana, tipo de gymkhana, número de puntos y mostrar solamente las gymkhanas accesibles.
+
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/AdvancedSearch.PNG" width="230" height="430" />
+
+### Ajustes
+En la pantalla de ajustes cada usuario podrá seleccionar la configuración que más se ajuste.
+
+Se podrá mostrar u ocultar la foto de del perfil de Google, así como cambiar el nombre del usuario o configurar el grado de precisión del GPS. Además, también se podrán activar o desactivar las notificaciones.
+
+También se podrán ajustar algunos parámetros para hacer la aplicación más accesible, como sería el esquema de color o dejar activada por defecto la opción de que solamente se muestren las gymkhanas con puntos accesibles.
+
+A mayores, desde esta pantalla también se podrá cerrar la sesión de Google, permitiendo así que el usuario pueda loguearse con otra cuenta.
+
+<img src="https://raw.githubusercontent.com/wiki/Aletibazo/GymkhanaChain/images/Mockups/Settings.PNG" width="230" height="430" />
+
 ## UIs
 
 ### Pantalla Principal
