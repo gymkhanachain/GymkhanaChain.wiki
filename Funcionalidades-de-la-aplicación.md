@@ -34,3 +34,13 @@ Para guardar información de las gymkhanas y que los usuarios puedan acceder a �
 Dentro del servidor, los datos estarán almacenados en una base de datos relacional (postgres, mariaDB, aún por definir).
 
 También guardaremos datos del progreso de los jugadores (nivel, logros, estadísticas...) con la API de Google Play Games Services.
+
+# Funcionalidades de sensorizado
+No se contempla la utilización de sensórica para la primera versión completa de la aplicación. 
+Sin embargo, no se descarta que en un futuro se vayan a emplear sensores como giroscopios, acelerómetros y demás cuando se añadan nuevos tipos de puntos en las gymkhanas.
+
+Alguna de esas funcionalidades podrían ser:
+* Movimiento del dispositivo: realizar captura de gestos por parte del usuario (mover, girar, agitar móvil, etc)
+* Incorporar actividades que involucren AR (rotaciones, medidor de temperatura y batería)
+* Movimientos del usuario (giroscopio, etc)
+* Monitorización del dispositivo: consulta de sensores de temperatura y uso de batería para activar y desactivar funcionalidades de la aplicación automáticamente
